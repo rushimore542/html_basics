@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style> 
+
+div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  
+  animation-name: myAnimation;
+  animation-duration: 4s;
+}
+
+@keyframes myAnimation {
+  from {background-color: red;}
+  to {background-color: yellow;}
+}
+</style>
+</head>
+<body>
+    <!--
+    The animation-name property specifies a name for the animation.
+
+The animation-duration property defines how long an animation should take to complete.
+ If this property is not specified, no animation will occur, because the default value is 0s (0 seconds).
+
+The CSS @keyframes rule is used to control the steps in an animation sequence by defining 
+CSS styles for points along the animation sequence.
+
+An animation is created by gradually changing from one set of CSS styles to another. 
+During an animation, you can change the set of CSS styles many times.
+    -->
+
+<h1>CSS Animation</h1>
+
+<div></div>
+
+<p><b>Note:</b> When an animation is finished, it goes back to its original style.</p>
+
+</body>
+</html>

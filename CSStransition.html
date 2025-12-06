@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  transition: width 2s;
+}
+
+div:hover {
+  width: 300px;
+}
+</style>
+</head>
+<body>
+    <!--
+    To create a transition effect, you must specify the CSS property you want to add a transition to, 
+    and the duration of the transition.
+    The following example shows a 100px * 100px <div> element. 
+    The <div> element has specified a transition effect for the width property, with a duration of 2 seconds:
+    div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  transition: width 2s;
+}
+  The transition is triggered when there is a change in the element's properties. 
+  This often happens within pseudo-classes (:hover, :active, :focus, or :checked).
+        -->
+  
+<h1>The transition Property</h1>
+
+<p>Hover over the div element below, to see the transition effect:</p>
+<div></div>
+
+</body>
+</html>
